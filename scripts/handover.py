@@ -44,7 +44,7 @@ def steps(items):
 
 story = [
     Paragraph("Akhil &amp; Johncy: your wedding invitation", H1),
-    Paragraph("A guide for publishing, sharing and changing the invitation. Wedding: Sunday, 27 December 2026, "
+    Paragraph("A guide for publishing, sharing and changing the invitation. Wedding: Monday, 28 December 2026, "
               "11:00 AM, Good Shepherd Church, Kuttyamvayal.", P),
     Spacer(1, 4 * mm),
     Table([[shot("mobile", 52), shot("mobile-hero", 52), shot("mobile-date", 52)]], colWidths=[57 * mm] * 3),
@@ -68,12 +68,12 @@ story = [
         "Push this folder to a new Git repository (GitHub, GitLab or Bitbucket).",
         "On vercel.com choose <b>Add New &gt; Project</b> and import the repository.",
         "Set <b>Project Name</b> to <b>akhil-weds-johncy</b>. Leave the framework (Next.js) and other settings as they are.",
-        "Press <b>Deploy</b>. If the name is free the address is <b>akhil-weds-johncy.vercel.app</b>. If Vercel gives a different one, use that.",
+        "Press <b>Deploy</b>. The live address is <b>akhil-weds-johncy-virid.vercel.app</b>.",
     ]),
     Paragraph("2. Share on WhatsApp", H2),
     table([
-        ["Invitation with the envelope", "https://akhil-weds-johncy.vercel.app"],
-        ["Straight to the card (wedding morning)", "https://akhil-weds-johncy.vercel.app/?open=1"],
+        ["Invitation with the envelope", "https://akhil-weds-johncy-virid.vercel.app"],
+        ["Straight to the card (wedding morning)", "https://akhil-weds-johncy-virid.vercel.app/?open=1"],
     ], [62, 104]),
     Paragraph("Share only the main address shown on the Vercel project page; preview links can ask guests to sign in. "
               "WhatsApp remembers a link preview, so if you change the preview picture after sharing, add <b>?v=2</b> to the link.", P),

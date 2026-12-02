@@ -42,7 +42,7 @@ export function icsFile(): string {
     "PRODID:-//akhil-weds-johncy//invitation//EN",
     "CALSCALE:GREGORIAN",
     "BEGIN:VEVENT",
-    "UID:wedding-20261227@akhil-weds-johncy",
+    "UID:wedding-20261228@akhil-weds-johncy",
     "DTSTAMP:20261201T000000Z",
     `DTSTART:${start}`,
     `DTEND:${end}`,

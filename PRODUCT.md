@@ -16,7 +16,7 @@ Wedding guests (family, parishioners, friends) in Kerala and abroad who receive 
 
 ## Product Purpose
 
-A digital Roman Catholic wedding invitation for Akhil George and Johncy Johnson. The requester is making it for their sister. Success: a guest opens it, enjoys the opening, and can reach the church on 27 December without asking anyone.
+A digital Roman Catholic wedding invitation for Akhil George and Johncy Johnson. The requester is making it for their sister. Success: a guest opens it, enjoys the opening, and can reach the church on 28 December without asking anyone.
 
 ## Operating Context
 
@@ -26,8 +26,8 @@ Shared as a link. Opened once or twice, then reopened on the day for the map.
 
 Confirmed facts:
 - Groom: Akhil George, house name Vadakkekkara, son of George V. K. & Jessy George.
-- Bride: Johncy Johnson, house name Thannittamakkiyil, daughter of Johnson & Anice Johnson.
-- Holy Matrimony: Sunday 27 December 2026, 11:00 AM IST, Good Shepherd Church, Kuttyamvayal.
+- Bride: Johncy Johnson, house name Thannittamakkil, daughter of Johnson & Anice Johnson.
+- Holy Matrimony: Monday 28 December 2026, 11:00 AM IST, Good Shepherd Church, Kuttyamvayal.
 - Reception: at the parish hall. No separate time given; it follows the ceremony.
 - Map: https://maps.app.goo.gl/jJYAv2WQkkTtjXXo7 (resolves to 11.6718912, 75.9395905).
 - Language: English, with the Bible verse and a greeting also in Malayalam.

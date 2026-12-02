@@ -5,17 +5,17 @@ import { invitation, siteUrl } from "@/lib/invitation";
 import { TIED, buildRibbon, sampleStrip, type RibbonState } from "@/lib/ribbon";
 
 describe("date", () => {
-  it("is a Sunday in India", () => {
+  it("is a Monday in India", () => {
     const day = new Intl.DateTimeFormat("en-IN", { weekday: "long", timeZone: "Asia/Kolkata" }).format(
       new Date(invitation.start),
     );
-    expect(day).toBe("Sunday");
+    expect(day).toBe("Monday");
     expect(invitation.dateLong.startsWith(day)).toBe(true);
   });
-  it("places 27 December 2026 in the Sunday column", () => {
-    expect(dateParts(invitation.start)).toEqual({ year: 2026, month: 12, day: 27 });
+  it("places 28 December 2026 in the Monday column", () => {
+    expect(dateParts(invitation.start)).toEqual({ year: 2026, month: 12, day: 28 });
     const grid = monthGrid(2026, 12);
-    expect(grid.indexOf(27) % 7).toBe(0);
+    expect(grid.indexOf(28) % 7).toBe(1);
     expect(grid.length % 7).toBe(0);
   });
 });
@@ -23,26 +23,26 @@ describe("date", () => {
 describe("countdown", () => {
   const at = (iso: string) => countdownTo(invitation.start, new Date(iso).getTime());
   it("counts down", () => {
-    expect(at("2026-12-26T10:59:59+05:30")).toEqual({ state: "before", days: 1, hours: 0, minutes: 0, seconds: 1 });
+    expect(at("2026-12-27T10:59:59+05:30")).toEqual({ state: "before", days: 1, hours: 0, minutes: 0, seconds: 1 });
   });
   it("says today from the ceremony until midnight IST", () => {
-    expect(at("2026-12-27T11:00:00+05:30").state).toBe("today");
-    expect(at("2026-12-27T23:59:00+05:30").state).toBe("today");
+    expect(at("2026-12-28T11:00:00+05:30").state).toBe("today");
+    expect(at("2026-12-28T23:59:00+05:30").state).toBe("today");
   });
   it("never goes negative afterwards", () => {
-    expect(at("2026-12-28T00:00:00+05:30").state).toBe("after");
+    expect(at("2026-12-29T00:00:00+05:30").state).toBe("after");
   });
 });
 
 describe("calendar", () => {
   it("writes the event at 05:30 UTC with CRLF lines of at most 75 characters", () => {
     const ics = icsFile();
-    expect(ics).toContain("DTSTART:20261227T053000Z\r\n");
+    expect(ics).toContain("DTSTART:20261228T053000Z\r\n");
     expect(ics).toContain("LOCATION:Good Shepherd Church\\, Kuttyamvayal");
     for (const line of ics.split("\r\n")) expect(line.length).toBeLessThanOrEqual(75);
   });
   it("links Google Calendar with the same start", () => {
-    expect(new URL(googleCalendarUrl()).searchParams.get("dates")).toBe("20261227T053000Z/20261227T083000Z");
+    expect(new URL(googleCalendarUrl()).searchParams.get("dates")).toBe("20261228T053000Z/20261228T083000Z");
   });
 });
 
@@ -50,7 +50,7 @@ describe("site url", () => {
   it("prefers an explicit address, then Vercel's, then the couple's name", () => {
     expect(siteUrl({ NEXT_PUBLIC_SITE_URL: "https://x.test/" })).toBe("https://x.test");
     expect(siteUrl({ VERCEL_PROJECT_PRODUCTION_URL: "a.vercel.app" })).toBe("https://a.vercel.app");
-    expect(siteUrl({})).toBe("https://akhil-weds-johncy.vercel.app");
+    expect(siteUrl({})).toBe("https://akhil-weds-johncy-virid.vercel.app");
   });
 });
 

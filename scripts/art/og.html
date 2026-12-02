@@ -4,18 +4,21 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body { width: 1200px; height: 630px; overflow: hidden; position: relative; color: #2b3650; font-family: "EB Garamond", serif;
-    background: radial-gradient(90% 120% at 55% 30%, #fbf8f1, #ece5d8 60%, #dcd4c5); }
+    background:
+      linear-gradient(163deg, transparent 8%, rgba(255,253,248,.85) 19%, transparent 31%, rgba(152,134,104,.16) 44%, rgba(255,253,248,.7) 55%, transparent 66%, rgba(152,134,104,.2) 81%, rgba(255,253,248,.6) 92%, transparent),
+      linear-gradient(24deg, rgba(152,134,104,.14), transparent 30%, rgba(255,253,248,.55) 48%, rgba(152,134,104,.12) 63%, transparent 82%),
+      radial-gradient(90% 120% at 55% 35%, #fbf8f1, #ece4d5 60%, #d8cfbd); }
   img { position: absolute; }
   .arch { position: absolute; left: 44px; top: 36px; width: 322px; height: 620px; border-radius: 170px 170px 0 0; overflow: hidden;
     border: 8px solid #fbf8f2; outline: 1px solid #b9c6da; box-shadow: 0 26px 40px -18px rgba(43,54,80,.5); }
   .arch img { width: 100%; height: 100%; object-fit: cover; object-position: center 62%; position: static; }
-  .words { position: absolute; left: 372px; width: 640px; top: 132px; text-align: center; }
+  .words { position: absolute; left: 372px; width: 690px; top: 82px; text-align: center; }
   svg { width: 38px; color: #3f5373; }
-  .lead { font-style: italic; font-size: 30px; margin-top: 8px; }
-  .name { font-family: "Pinyon Script", cursive; font-size: 102px; line-height: 1.6; white-space: nowrap; }
+  .lead { font-style: italic; font-size: 36px; margin-top: 6px; color: #3f5373; }
+  .name { font-family: "Pinyon Script", cursive; font-size: 112px; line-height: 1.5; white-space: nowrap; }
   .amp { font-family: "Pinyon Script", cursive; font-size: 76px; color: #5f789a; }
-  .date { font-size: 38px; font-weight: 500; margin-top: 4px; }
-  .place { font-size: 28px; margin-top: 4px; }
+  .date { font-size: 46px; font-weight: 500; }
+  .place { font-size: 33px; margin-top: 4px; }
   .a { width: 430px; right: -92px; top: -88px; transform: rotate(90deg); }
   .b { width: 400px; right: -88px; bottom: -92px; transform: rotate(180deg); }
   .w { width: 66px; }
@@ -25,7 +28,8 @@
 <img class="b" src="../../public/art/spray-b.webp" alt="">
 <div class="words">
   <svg viewBox="0 0 40 56" fill="currentColor"><path d="M17.5 2h5v13H35v5H22.500v34h-5V20H5v-5h12.5z"/></svg>
+  <p class="lead">Wedding Invitation</p>
   <p class="name">Akhil <span class="amp">&amp;</span> Johncy</p>
-  <p class="date">Sunday, 27 December 2026</p>
+  <p class="date">Monday, 28 December 2026</p>
   <p class="place">Good Shepherd Church, Kuttyamvayal</p>
 </div>

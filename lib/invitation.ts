@@ -10,15 +10,15 @@ export const invitation = {
   bride: {
     first: "Johncy",
     full: "Johncy Johnson",
-    house: "Thannittamakkiyil House",
+    house: "Thannittamakkil House",
     relation: "Daughter of",
     parents: ["Mr. Johnson", "Mrs. Anice Johnson"],
   },
   /** 11:00 AM India Standard Time. */
-  start: "2026-12-27T11:00:00+05:30",
+  start: "2026-12-28T11:00:00+05:30",
   /** Only used by calendar apps, which need an end time. Not shown on the card. */
   calendarHours: 3,
-  dateLong: "Sunday, 27 December 2026",
+  dateLong: "Monday, 28 December 2026",
   time: "11:00 AM",
   venue: {
     name: "Good Shepherd Church",
@@ -44,5 +44,5 @@ export const venueAddress = `${invitation.venue.name}, ${invitation.venue.place}
 export function siteUrl(env: Record<string, string | undefined> = process.env): string {
   if (env.NEXT_PUBLIC_SITE_URL) return env.NEXT_PUBLIC_SITE_URL.replace(/\/$/, "");
   if (env.VERCEL_PROJECT_PRODUCTION_URL) return `https://${env.VERCEL_PROJECT_PRODUCTION_URL}`;
-  return "https://akhil-weds-johncy.vercel.app";
+  return "https://akhil-weds-johncy-virid.vercel.app";
 }

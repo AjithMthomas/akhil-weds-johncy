@@ -26,7 +26,7 @@ idle (ribbon breathes, tassel sways) -> tap -> right loop pulls through -> left 
 - static export friendly; deploy on Vercel (only when user asks)
 
 ## Copy
-Sign of the Cross invocation; "With the blessings of Almighty God, together with our families"; Akhil George (Vadakkekkara), son of Mr George V. K. & Mrs Jessy George; Johncy Johnson, daughter of Mr Johnson & Mrs Anice Johnson; "invite you to the Holy Sacrament of Matrimony"; Sunday 27 December 2026, 11:00 AM; Good Shepherd Church, Kuttyamvayal; Reception at the parish hall following the ceremony; "Your presence and prayers are the greatest gift."
+Sign of the Cross invocation; "With the blessings of Almighty God, together with our families"; Akhil George (Vadakkekkara), son of Mr George V. K. & Mrs Jessy George; Johncy Johnson, daughter of Mr Johnson & Mrs Anice Johnson; "invite you to the Holy Sacrament of Matrimony"; Monday 28 December 2026, 11:00 AM; Good Shepherd Church, Kuttyamvayal; Reception at the parish hall following the ceremony; "Your presence and prayers are the greatest gift."
 
 ## Checks
 Vitest, ESLint, tsc, next build; screenshots at 360x640, 390x844, 430x932, 1440x900 across opening frames; finish review; code review.
