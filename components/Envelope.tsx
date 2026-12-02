@@ -136,7 +136,10 @@ export function Envelope({ ready, onOpening, onOpened }: { ready: boolean; onOpe
 
       <div className="env-copy env-foot">
         <p className="env-aside">
-          You are invited to the wedding of {invitation.groom.first} &amp; {invitation.bride.first}
+          You are invited to the wedding of
+          <strong>
+            {invitation.groom.first} &amp; {invitation.bride.first}
+          </strong>
         </p>
         <button type="button" className="env-open" onClick={open}>
           Tap the seal to open
