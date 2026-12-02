@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.env*
+__pycache__/
+shots/
+.impeccable/review/
+.impeccable/brief-body.md
+.impeccable/hook.cache.json
+.impeccable/mocks/
+.impeccable/config.local.json
+.taste-skill/

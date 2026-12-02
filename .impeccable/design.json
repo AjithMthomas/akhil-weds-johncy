@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "title": "Design System: Akhil & Johncy Wedding Invitation",
+  "extensions": {
+    "colorMeta": {
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Laid Ivory",
+        "canonical": "#f4efe6",
+        "tonalRamp": [
+          "oklch(15% 0.011 82)",
+          "oklch(26% 0.015 82)",
+          "oklch(37% 0.018 82)",
+          "oklch(48% 0.018 82)",
+          "oklch(60% 0.018 82)",
+          "oklch(72% 0.015 82)",
+          "oklch(84% 0.011 82)",
+          "oklch(95% 0.005 82)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Card Paper",
+        "canonical": "#fbf8f2",
+        "tonalRamp": [
+          "oklch(15% 0.007 85)",
+          "oklch(26% 0.01 85)",
+          "oklch(37% 0.012 85)",
+          "oklch(48% 0.012 85)",
+          "oklch(60% 0.012 85)",
+          "oklch(72% 0.01 85)",
+          "oklch(84% 0.007 85)",
+          "oklch(95% 0.004 85)"
+        ]
+      },
+      "linen": {
+        "role": "neutral",
+        "displayName": "Linen",
+        "canonical": "#e9e2d5",
+        "tonalRamp": [
+          "oklch(15% 0.013 84)",
+          "oklch(26% 0.019 84)",
+          "oklch(37% 0.022 84)",
+          "oklch(48% 0.022 84)",
+          "oklch(60% 0.022 84)",
+          "oklch(72% 0.019 84)",
+          "oklch(84% 0.013 84)",
+          "oklch(95% 0.007 84)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#2b3650",
+        "tonalRamp": [
+          "oklch(15% 0.028 266)",
+          "oklch(26% 0.04 266)",
+          "oklch(37% 0.047 266)",
+          "oklch(48% 0.047 266)",
+          "oklch(60% 0.047 266)",
+          "oklch(72% 0.04 266)",
+          "oklch(84% 0.028 266)",
+          "oklch(95% 0.014 266)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "#4b5871",
+        "tonalRamp": [
+          "oklch(15% 0.027 264)",
+          "oklch(26% 0.038 264)",
+          "oklch(37% 0.045 264)",
+          "oklch(48% 0.045 264)",
+          "oklch(60% 0.045 264)",
+          "oklch(72% 0.038 264)",
+          "oklch(84% 0.027 264)",
+          "oklch(95% 0.013 264)"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "Toile Blue",
+        "canonical": "#6d86a8",
+        "tonalRamp": [
+          "oklch(15% 0.036 258)",
+          "oklch(26% 0.051 258)",
+          "oklch(37% 0.06 258)",
+          "oklch(48% 0.06 258)",
+          "oklch(60% 0.06 258)",
+          "oklch(72% 0.051 258)",
+          "oklch(84% 0.036 258)",
+          "oklch(95% 0.018 258)"
+        ]
+      },
+      "blue-deep": {
+        "role": "primary",
+        "displayName": "Chapel Slate",
+        "canonical": "#3f5373",
+        "tonalRamp": [
+          "oklch(15% 0.035 260)",
+          "oklch(26% 0.049 260)",
+          "oklch(37% 0.058 260)",
+          "oklch(48% 0.058 260)",
+          "oklch(60% 0.058 260)",
+          "oklch(72% 0.049 260)",
+          "oklch(84% 0.035 260)",
+          "oklch(95% 0.017 260)"
+        ]
+      },
+      "mist": {
+        "role": "secondary",
+        "displayName": "Morning Mist",
+        "canonical": "#d9e2ee",
+        "tonalRamp": [
+          "oklch(15% 0.021 256)",
+          "oklch(26% 0.03 256)",
+          "oklch(37% 0.035 256)",
+          "oklch(48% 0.035 256)",
+          "oklch(60% 0.035 256)",
+          "oklch(72% 0.03 256)",
+          "oklch(84% 0.021 256)",
+          "oklch(95% 0.011 256)"
+        ]
+      },
+      "rule": {
+        "role": "secondary",
+        "displayName": "Hairline Blue",
+        "canonical": "#b9c6da",
+        "tonalRamp": [
+          "oklch(15% 0.024 258)",
+          "oklch(26% 0.034 258)",
+          "oklch(37% 0.04 258)",
+          "oklch(48% 0.04 258)",
+          "oklch(60% 0.04 258)",
+          "oklch(72% 0.034 258)",
+          "oklch(84% 0.024 258)",
+          "oklch(95% 0.012 258)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Couple's names on the opening painting."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Script section titles."
+      },
+      "scripture": {
+        "displayName": "Scripture",
+        "purpose": "The opening verse."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Event names."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Invitation and date lines."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Button text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Weekday heads and countdown units."
+      },
+      "malayalam": {
+        "displayName": "Malayalam",
+        "purpose": "Malayalam verse and greeting."
+      }
+    },
+    "shadows": [
+      {
+        "name": "laid-sheet",
+        "value": "0 24px 34px -24px rgba(43, 54, 80, 0.55)",
+        "purpose": "family arches and map frame."
+      },
+      {
+        "name": "column",
+        "value": "0 20px 60px -20px rgba(43, 54, 80, 0.45)",
+        "purpose": "the letter over the desktop backdrop."
+      },
+      {
+        "name": "leaf-on-slate",
+        "value": "0 30px 40px -24px rgba(12, 18, 32, 0.75)",
+        "purpose": "the calendar leaf."
+      },
+      {
+        "name": "floating-control",
+        "value": "0 10px 20px -10px rgba(20, 28, 46, 0.6)",
+        "purpose": "the two dock pills."
+      },
+      {
+        "name": "envelope",
+        "value": "0 30px 45px -22px rgba(63, 58, 70, 0.5), 0 8px 16px -8px rgba(63, 58, 70, 0.3)",
+        "purpose": "the envelope body."
+      },
+      {
+        "name": "butterfly",
+        "value": "drop-shadow(0 7px 5px rgba(43, 54, 80, 0.22))",
+        "purpose": "lifts butterflies off the page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-settle",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Button lift (0.25s) and the medallion's beckoning ring (2.6s loop)."
+      },
+      {
+        "name": "envelope-opening",
+        "value": "GSAP timeline, about 5.2s: ribbon pull and fall, flap hinge from 2.55s, card rise from 3.2s, fade at 4.6s",
+        "purpose": "Signature opening; skippable. Reduced motion replaces it with a 0.5s fade."
+      },
+      {
+        "name": "tassel-sway",
+        "value": "4.2s ease-in-out alternate, -3.5deg to 3.5deg",
+        "purpose": "Idle life on the envelope."
+      },
+      {
+        "name": "wing-flap",
+        "value": "0.26s to 0.36s ease-in-out alternate, rotateY 0deg to 68deg",
+        "purpose": "Butterfly wings."
+      },
+      {
+        "name": "scroll-drift",
+        "value": "GSAP ScrollTrigger, scrub true to 0.6, ease none or power1.out",
+        "purpose": "Sprays drift, arches slide in, line drawings trace themselves."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "column",
+        "value": "480px"
+      },
+      {
+        "name": "envelope-sprays",
+        "value": "700px"
+      },
+      {
+        "name": "compact",
+        "value": "(max-width: 340px), (max-height: 600px)"
+      },
+      {
+        "name": "sideways",
+        "value": "(orientation: landscape) and (max-height: 560px)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "description": "Main action on ivory.",
+      "html": "<button class=\"ds-btn ds-btn-solid\">Get directions</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-family:'EB Garamond','Times New Roman',serif;font-size:1.125rem;cursor:pointer;transition:translate .25s cubic-bezier(.16,1,.3,1),background-color .25s}.ds-btn:hover{translate:0 -2px}.ds-btn:active{translate:0 1px}.ds-btn:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-btn-solid{background:#3f5373;color:#fbf8f2}",
+      "refersTo": "button-solid"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "description": "Second action on ivory and mist.",
+      "html": "<button class=\"ds-btn ds-btn-ink\">Copy location</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-family:'EB Garamond','Times New Roman',serif;font-size:1.125rem;cursor:pointer;transition:translate .25s cubic-bezier(.16,1,.3,1),background-color .25s}.ds-btn:hover{translate:0 -2px}.ds-btn:active{translate:0 1px}.ds-btn:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-btn-ink{border-color:#3f5373;color:#2b3650;background:rgba(251,248,242,.8)}",
+      "refersTo": "button-ink"
+    },
+    {
+      "name": "Light and Line Buttons on Slate",
+      "kind": "button",
+      "description": "Paired actions on the slate chapter.",
+      "html": "<div class=\"ds-slate\"><button class=\"ds-btn ds-btn-light\">Add to Google Calendar</button><button class=\"ds-btn ds-btn-line\">iPhone or other calendar</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-family:'EB Garamond','Times New Roman',serif;font-size:1.125rem;cursor:pointer;transition:translate .25s cubic-bezier(.16,1,.3,1),background-color .25s}.ds-btn:hover{translate:0 -2px}.ds-btn:active{translate:0 1px}.ds-btn:focus-visible{outline:2px solid currentColor;outline-offset:4px}.ds-slate{display:flex;flex-direction:column;gap:12px;padding:20px;background:#3f5373}.ds-btn-light{background:#fbf8f2;color:#2b3650}.ds-btn-line{background:transparent;color:#fbf8f2;border-color:rgba(251,248,242,.6)}",
+      "refersTo": "button-light"
+    },
+    {
+      "name": "Floating Dock",
+      "kind": "nav",
+      "description": "The only persistent controls once the letter is open.",
+      "html": "<div class=\"ds-dock\"><button class=\"ds-pause\" aria-label=\"Rest the butterflies\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"6\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"/><rect x=\"14\" y=\"4\" width=\"4\" height=\"16\" rx=\"1\"/></svg></button><a class=\"ds-go\" href=\"#\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"><polygon points=\"3 11 22 2 13 21 11 13 3 11\"/></svg>Directions</a></div>",
+      "css": ".ds-dock{display:flex;justify-content:space-between;gap:24px;padding:14px}.ds-pause,.ds-go{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;min-width:48px;border-radius:999px;border:1px solid #b9c6da;box-shadow:0 10px 20px -10px rgba(20,28,46,.6)}.ds-pause{background:#fbf8f2;color:#2b3650;padding:0}.ds-go{background:#2b3650;color:#fbf8f2;padding:0 20px;text-decoration:none;font-family:'EB Garamond','Times New Roman',serif;font-size:1.0625rem}.ds-pause:focus-visible,.ds-go:focus-visible{outline:2px solid currentColor;outline-offset:4px}",
+      "refersTo": "dock-directions"
+    },
+    {
+      "name": "Family Arch",
+      "kind": "card",
+      "description": "Arched, double-framed sheet for one family.",
+      "html": "<article class=\"ds-arch\"><h3>Johncy Johnson</h3><p class=\"ds-house\">Thannittamakkiyil House</p><p class=\"ds-rel\">Daughter of</p><p>Mr. Johnson<br>&amp; Mrs. Anice Johnson</p></article>",
+      "css": ".ds-arch{max-width:330px;padding:74px 22px 34px;text-align:center;border-radius:999px 999px 10px 10px;background:#fbf8f2;color:#2b3650;border:1px solid #b9c6da;outline:1px solid #b9c6da;outline-offset:-9px;box-shadow:0 24px 34px -24px rgba(43,54,80,.55);font-family:'EB Garamond','Times New Roman',serif;font-size:1.25rem}.ds-arch h3{margin:0;font-weight:400;font-family:'Pinyon Script',cursive;font-size:2.6rem;line-height:1.15}.ds-arch p{margin:0}.ds-arch .ds-house{font-weight:500}.ds-arch .ds-rel{margin-top:16px;font-style:italic;color:#4b5871}",
+      "refersTo": "family-arch"
+    },
+    {
+      "name": "Countdown Unit",
+      "kind": "custom",
+      "description": "Small outlined arch on slate.",
+      "html": "<div class=\"ds-cd\"><div class=\"ds-unit\"><b>24</b><span>days</span></div><div class=\"ds-unit\"><b>18</b><span>hours</span></div></div>",
+      "css": ".ds-cd{display:flex;gap:10px;padding:20px;background:#3f5373;font-family:'EB Garamond','Times New Roman',serif;color:#fbf8f2;text-align:center}.ds-unit{width:82px;padding:10px 0 8px;border:1px solid rgba(251,248,242,.35);border-radius:999px 999px 8px 8px}.ds-unit b{display:block;font-weight:400;font-size:2rem;line-height:40px;font-variant-numeric:lining-nums tabular-nums}.ds-unit span{display:block;font-size:.9375rem;color:#dfe6f1}"
+    },
+    {
+      "name": "Map Name Pill",
+      "kind": "chip",
+      "description": "Names the pin on the arched map.",
+      "html": "<span class=\"ds-pill\">Good Shepherd Church</span>",
+      "css": ".ds-pill{display:inline-block;padding:5px 14px;border-radius:999px;background:#fbf8f2;color:#2b3650;border:1px solid #b9c6da;box-shadow:0 8px 14px -8px rgba(43,54,80,.55);font-family:'EB Garamond','Times New Roman',serif;font-size:1rem;font-weight:600}",
+      "refersTo": "map-label"
+    },
+    {
+      "name": "Script Title and Flourish",
+      "kind": "custom",
+      "description": "Section opening and passage divider.",
+      "html": "<div class=\"ds-head\"><h2>The Celebration</h2><svg viewBox=\"0 0 200 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"><path d=\"M100 12C86 12 82 3 72 4s-8 11 1 10M100 12c14 0 18-9 28-8s8 11-1 10M72 4C50 7 38 15 6 12M128 4c22 3 34 11 66 8\"/><path d=\"M100 5c3 4 3 10 0 14-3-4-3-10 0-14z\" fill=\"currentColor\"/></svg></div>",
+      "css": ".ds-head{padding:20px;text-align:center;background:#f4efe6}.ds-head h2{margin:0;font-weight:400;font-family:'Pinyon Script',cursive;font-size:3rem;line-height:1.1;color:#3f5373}.ds-head svg{width:180px;margin-top:34px;color:#6d86a8}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Untied Letter",
+    "overview": "The page is a physical wedding letter that the guest unties with their own tap. A full-screen envelope of ivory laid paper, printed with dusty-blue toile and closed with a satin ribbon, a pewter medallion and a silk tassel, opens into a single continuous scroll. Everything after it reads as the inside of the same letter: paper grain, white roses with small blue blossoms, pale-blue butterflies, and one ink.\n\nThe register is ceremonial and unhurried. Content is centred in a single phone-width column, set large for older readers, with one idea per stretch of scroll. A formal script carries names and the titles of sections; an old-style serif carries every fact. Motion behaves like physical things: ribbon under gravity, paper on a hinge, flowers drifting as the page moves, butterflies passing behind and in front of the sprays.\n\nThe confirmed rejection is the stacked-card \"save the date\" landing page.",
+    "keyCharacteristics": [
+      "Warm ivory papers against a narrow family of slate and dusty blues",
+      "Pinyon Script for names and titles, EB Garamond for everything that must be read",
+      "Arched tops and full pills; square corners are rare and only slightly softened",
+      "Printed grain and hand-built florals as material, not decoration applied afterwards",
+      "Large touch targets and plain-worded actions"
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Rule",
+        "body": "Text is slate ink or chapel slate on paper, and card paper on slate. No black, and no accent hue outside the blue family.",
+        "section": "colors"
+      },
+      {
+        "name": "The Slate Chapter Rule",
+        "body": "The date section inverts the system: chapel slate ground (a soft radial from a lighter slate at the top), paper text, and a paper calendar leaf laid on it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Signature Rule",
+        "body": "Script is for names and section titles (and the single joining word \"with\"). Facts, instructions, dates and buttons are always serif.",
+        "section": "typography"
+      },
+      {
+        "name": "The Grandparent Rule",
+        "body": "Routine text does not go below 0.9375rem, and the body stays at 1.1875rem.",
+        "section": "typography"
+      },
+      {
+        "name": "The Own Script Rule",
+        "body": "Malayalam is set in its own serif with open leading, tagged with its language, and never italicised.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper On Paper Rule",
+        "body": "A shadow means one sheet or object is physically above another. Text blocks and washes cast none.",
+        "section": "elevation & depth"
+      }
+    ],
+    "dos": [
+      "Do keep names and section titles in script and every fact in serif, per The Signature Rule.",
+      "Do lay new objects on the letter as paper: paper fill, hairline in rule blue, and the laid-sheet shadow.",
+      "Do use the arch for framed content and the pill for anything pressable.",
+      "Do keep touch targets at 44px or more, and primary actions at 52px.",
+      "Do put a soft paper veil or glow behind text that sits over painted art.",
+      "Do make scroll and ambient motion removable: content must rest complete under reduced motion."
+    ],
+    "donts": [
+      "Don't break the page into a stack of \"save the date\" cards; it is one letter.",
+      "Don't set body text, dates or controls in script.",
+      "Don't use toile blue for text; it is for drawn lines.",
+      "Don't introduce hues outside the ivory and slate-blue families in interface elements.",
+      "Don't make the opening a gate: no step may trap the guest or hide the way to the church."
+    ]
+  }
+}
