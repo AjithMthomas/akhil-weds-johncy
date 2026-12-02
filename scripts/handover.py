@@ -88,7 +88,7 @@ story = [
     Paragraph("4. Add the final couple painting", H2),
     Paragraph("The current painting is a stand-in drawn in code. Use the ready-made prompt in <b>docs/couple-art-prompt.md</b> "
               "in an AI image tool, keeping the upper third of the picture plain. Save the result as <b>public/art/couple.webp</b>, "
-              "re-make the preview picture as that file describes, and push. Vercel updates the site by itself.", P),
+              "and push. Vercel updates the site by itself.", P),
     Paragraph("5. Change a detail", H2),
     table([
         ["Names, houses, parents, time, venue, reception, map", "lib/invitation.ts"],

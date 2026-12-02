@@ -18,7 +18,7 @@ The card currently shows a stand-in painting drawn in code. Replace it with a ri
 1. Export the picture, ideally at least 1200 x 2100 pixels.
 2. Save it as `public/art/couple.webp`, replacing the stand-in. If you have a PNG or JPG, either convert it to WebP, or save it as `public/art/couple.jpg` and change `coupleArt` in `lib/invitation.ts`. Keep it under about 400 KB so it opens quickly on mobile data.
 3. Update `coupleArtAlt` in the same file if the scene differs.
-4. The WhatsApp preview uses its own photo (`scripts/art/share-photo.jpg`), so this painting does not change it.
+4. The WhatsApp preview is a separate photo (`public/akhil-johncy-photo.jpg`), so this painting does not change it.
 5. Push. Vercel redeploys on its own.
 
 Do not run `python scripts/art/couple.py` afterwards: it would overwrite your painting with the stand-in.
