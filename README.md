@@ -21,7 +21,7 @@ npm run build
 | Bible verses and wording | `components/sections/` |
 | Colours, sizes, layout | `app/globals.css` |
 | Couple painting | see `docs/couple-art-prompt.md` |
-| WhatsApp preview picture | `public/invite-28-dec.jpg` (source: `scripts/art/og.html`) |
+| WhatsApp preview picture | `public/invite-akhil-johncy.jpg` (source: `scripts/art/og.html`, photo: `scripts/art/share-photo.jpg`) |
 
 If the date changes, update `start` and `dateLong` together in `lib/invitation.ts` (the calendar, countdown, calendar file and preview text follow), then the event ID and stamp in `lib/calendar.ts`, the tests and the preview picture.
 
@@ -39,7 +39,7 @@ Share only the production address shown on the project page. Preview deployment 
 - Invitation with the envelope: `https://akhil-weds-johncy-virid.vercel.app`
 - Straight to the card (handy on the wedding morning): `https://akhil-weds-johncy-virid.vercel.app/?open=1`
 
-WhatsApp remembers a link preview. If you change `invite-28-dec.jpg` after sharing, send the link with `?v=2` on the end to get the new picture.
+WhatsApp remembers a link preview. If you change `invite-akhil-johncy.jpg` after sharing, send the link with `?v=2` on the end to get the new picture.
 
 ## Check on real phones before sending widely
 
