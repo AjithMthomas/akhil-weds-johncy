@@ -28,7 +28,7 @@ Confirmed facts:
 - Groom: Akhil George, house name Vadakkekkara, son of George V. K. & Jessy George.
 - Bride: Johncy Johnson, house name Thannittamakkil, daughter of Johnson & Anice Johnson.
 - Holy Matrimony: Monday 28 December 2026, 11:00 AM IST, Good Shepherd Church, Kuttyamvayal.
-- Reception: at the parish hall. No separate time given; it follows the ceremony.
+- Reception: at the residence. No separate time given; it follows the ceremony.
 - Map: https://maps.app.goo.gl/jJYAv2WQkkTtjXXo7 (resolves to 11.6718912, 75.9395905).
 - Language: English, with the Bible verse and a greeting also in Malayalam.
 - Left out for now: parish names, RSVP phone number.

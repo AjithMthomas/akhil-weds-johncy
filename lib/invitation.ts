@@ -28,7 +28,7 @@ export const invitation = {
     mapLink: "https://maps.app.goo.gl/jJYAv2WQkkTtjXXo7",
   },
   reception: {
-    name: "Parish Hall",
+    name: "Residence",
     when: "Following the ceremony",
   },
   /** Replace public/art/couple.webp with your own painting (see docs/couple-art-prompt.md). */

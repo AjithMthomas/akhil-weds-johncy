@@ -57,7 +57,7 @@ story = [
     ], [32, 134]),
     Paragraph("Good to know", H2),
     *[Paragraph(t, LI, bulletText="•") for t in [
-        "The reception is shown as the Parish Hall, following the ceremony. No separate time was given.",
+        "The reception is shown as at the residence, following the ceremony. No separate time was given.",
         "Calendar apps need an end time, so the saved event runs 11:00 AM to 2:00 PM. This is not shown on the card.",
         "Parish names and an RSVP phone number are not on the card yet.",
         "The site asks search engines not to list it, but anyone who has the link can open it.",
@@ -88,7 +88,7 @@ story = [
     Paragraph("4. Add the final couple painting", H2),
     Paragraph("The current painting is a stand-in drawn in code. Use the ready-made prompt in <b>docs/couple-art-prompt.md</b> "
               "in an AI image tool, keeping the upper third of the picture plain. Save the result as <b>public/art/couple.webp</b>, "
-              "and push. Vercel updates the site by itself.", P),
+              "re-make the preview picture as that file describes, and push. Vercel updates the site by itself.", P),
     Paragraph("5. Change a detail", H2),
     table([
         ["Names, houses, parents, time, venue, reception, map", "lib/invitation.ts"],

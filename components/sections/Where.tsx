@@ -74,9 +74,7 @@ export function Where() {
           <h3>Reception</h3>
           <p className="order-when">{invitation.reception.when}</p>
           <p>
-            {invitation.reception.name}
-            <br />
-            {invitation.venue.name}, {invitation.venue.place}
+            At the {invitation.reception.name}
           </p>
         </li>
       </ol>

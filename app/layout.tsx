@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     url: "/",
     title,
     description,
-    images: [{ url: "/akhil-johncy-photo.jpg", width: 1023, height: 818, alt: `${invitation.groom.first} and ${invitation.bride.first}` }],
+    images: [{ url: "/invitation-card.jpg", width: 1200, height: 630, alt: `${invitation.groom.first} and ${invitation.bride.first}, wedding invitation` }],
   },
-  twitter: { card: "summary_large_image", title, description, images: ["/akhil-johncy-photo.jpg"] },
+  twitter: { card: "summary_large_image", title, description, images: ["/invitation-card.jpg"] },
   // a family invitation: share the link, keep it out of search results
   robots: { index: false, follow: false },
 };

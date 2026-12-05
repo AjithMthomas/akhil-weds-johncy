@@ -21,7 +21,7 @@ npm run build
 | Bible verses and wording | `components/sections/` |
 | Colours, sizes, layout | `app/globals.css` |
 | Couple painting | see `docs/couple-art-prompt.md` |
-| WhatsApp preview picture | `public/akhil-johncy-photo.jpg`; if you replace it, set its width and height in `app/layout.tsx` |
+| WhatsApp preview picture | `public/invitation-card.jpg`, 1200 x 630 (source: `scripts/art/og.html`) |
 
 If the date changes, update `start` and `dateLong` together in `lib/invitation.ts` (the calendar, countdown, calendar file and preview text follow), then the event ID and stamp in `lib/calendar.ts`, the tests and the preview picture.
 
